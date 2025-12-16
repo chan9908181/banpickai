@@ -1,2 +1,9 @@
-./data/
-.data
+data/
+*.npy
+*.json
+checkpoints/
+*.pth
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
